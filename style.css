@@ -266,3 +266,96 @@ body {
   50% { transform: scale(1.2); opacity: 1; }
   100% { transform: scale(1); opacity: 1; }
 }
+
+/* ==========================
+   MOBILE RESPONSIVE FIX
+   ========================== */
+@media (max-width: 600px) {
+
+  body {
+    height: auto;
+    padding: 20px 0;
+  }
+
+  .container {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .card {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .top-section div {
+    font-size: 14px;
+    min-width: 70px;
+    padding: 8px 12px;
+  }
+
+  .ques {
+    font-size: 26px;
+    padding: 12px 20px;
+  }
+
+  #userAnswer {
+    width: 150px;
+    font-size: 18px;
+    padding: 10px;
+  }
+
+  .submit-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+
+  .feedback img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .game-over h2 {
+    font-size: 36px;
+  }
+
+  .game-over p {
+    font-size: 22px;
+  }
+
+  .game-over button {
+    padding: 10px 24px;
+    font-size: 16px;
+  }
+
+  .board-section {
+    padding: 20px;
+    min-height: auto;
+  }
+
+  .start-btn {
+    padding: 14px 30px;
+    font-size: 18px;
+  }
+
+  .list-choice button {
+    padding: 10px 20px;
+    font-size: 16px;
+  }
+}
+
+/* Small Phones < 400px */
+@media (max-width: 400px) {
+  .ques {
+    font-size: 22px;
+  }
+
+  #userAnswer {
+    width: 130px;
+  }
+
+  .feedback img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
