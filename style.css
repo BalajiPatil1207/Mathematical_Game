@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+}
+
+.card {
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(20px);
+  padding: 30px;
+  border-radius: 25px;
+  border: 2px solid #fff;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6), 0 0 40px #ff00ff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8), 0 0 60px #00ffff;
+}
+
+.top-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.top-section div {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  padding: 12px 18px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  min-width: 100px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3), 0 0 20px #ff00ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.top-section div:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.5), 0 0 40px #00ffff;
+}
+
+.tips {
+  font-size: 16px;
+  color: #ffff99;
+  margin-bottom: 20px;
+  animation: glowTips 1.5s infinite alternate;
+}
+
+@keyframes glowTips {
+  0% { text-shadow: 0 0 5px #fff; }
+  50% { text-shadow: 0 0 15px #ff00ff, 0 0 20px #00ffff; }
+  100% { text-shadow: 0 0 5px #fff; }
+}
+
+.board-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 450px;
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid #fff;
+  background: linear-gradient(135deg, #000, #222);
+  box-shadow: inset 0 0 25px rgba(255,255,255,0.1);
+}
+
+.start-btn {
+  padding: 18px 45px;
+  font-size: 22px;
+  font-weight: 800;
+  background: linear-gradient(45deg, #ff00ff, #00ffff);
+  border: 2px solid rgba(255,255,255,0.5);
+  border-radius: 20px;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5), 0 0 20px #ff00ff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.start-btn:hover {
+  transform: scale(1.15) rotate(-2deg);
+  background: linear-gradient(45deg, #ff4b2b, #6a82fb);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6), 0 0 40px #00ffff;
+}
+
+.ques {
+  font-size: 36px;
+  font-weight: 900;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 18px 25px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  box-shadow: 0 10px 30px #ff00ff;
+  animation: pulseText 1.5s infinite alternate;
+}
+
+@keyframes pulseText {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+#userAnswer {
+  padding: 15px 20px;
+  font-size: 20px;
+  border-radius: 12px;
+  border: 2px solid #ff4b2b;
+  outline: none;
+  width: 200px;
+  text-align: center;
+  transition: all 0.3s ease;
+  color: #fff;
+  background: rgba(0,0,0,0.4);
+  box-shadow: 0 4px 15px #ff00ff;
+}
+
+#userAnswer:focus {
+  border-color: #00ffff;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+.submit-btn {
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(45deg, #ff00ff, #00ffff);
+  box-shadow: 0 6px 20px #ff00ff;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: scale(1.1) translateY(-2px);
+  box-shadow: 0 8px 25px #00ffff;
+}
+
+.feedback {
+  margin-top: 20px;
+  height: 180px;
+}
+
+.feedback img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  animation: bounceImg 0.7s ease;
+}
+
+@keyframes bounceImg {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.game-over {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 35px;
+  border-radius: 25px;
+  background: rgb(0, 0, 59);
+  color: #fff;
+  animation: fadeIn 1s ease forwards;
+}
+
+.game-over h2 {
+  font-size: 52px;
+  font-weight: 900;
+  text-shadow: 0 0 15px #fff, 0 0 30px #ff00ff;
+  animation: glowText 1.5s infinite alternate;
+}
+
+.game-over p {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffff66;
+  text-shadow: 0 0 5px #000;
+}
+
+.game-over button {
+  padding: 14px 35px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 14px;
+  cursor: pointer;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px #ff00ff;
+  transition: all 0.3s ease;
+}
+
+.game-over button:hover {
+  transform: scale(1.1) translateY(-3px);
+  box-shadow: 0 8px 25px #00ffff;
+  background: rgba(255,255,255,0.25);
+}
+
+/* Keep all previous styles (from my last reply) */
+
+.list-choice {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.list-choice button {
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(45deg,#ff00ff,#00ffff);
+  color: #fff;
+  box-shadow: 0 6px 20px #ff00ff;
+  transition: all 0.3s ease;
+}
+
+.list-choice button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 25px #00ffff;
+}
+
+.streak-badge {
+  animation: badgePop 0.6s ease forwards;
+}
+
+@keyframes badgePop {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
